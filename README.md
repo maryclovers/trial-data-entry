@@ -1,4 +1,6 @@
-# The nurse types 98.6
+# Trial Data Entry System
+
+**The nurse types 98.6.**
 
 The box is in Celsius. If nothing says so, that patient is on record as boiled, and somebody finds it eight months later.
 
