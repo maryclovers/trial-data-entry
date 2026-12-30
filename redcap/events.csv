@@ -1,0 +1,15 @@
+event_name,arm_num,unique_event_name
+Visit 1,1,visit_1_arm_1
+Visit 2,1,visit_2_arm_1
+Visit 3,1,visit_3_arm_1
+Visit 4,1,visit_4_arm_1
+Visit 5,1,visit_5_arm_1
+Visit 7,1,visit_7_arm_1
+Visit 8,1,visit_8_arm_1
+Visit 9,1,visit_9_arm_1
+Visit 10,1,visit_10_arm_1
+Visit 11,1,visit_11_arm_1
+Visit 12,1,visit_12_arm_1
+Visit 13,1,visit_13_arm_1
+Left early,1,left_early_arm_1
+Came back,1,came_back_arm_1
