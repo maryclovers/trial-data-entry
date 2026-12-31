@@ -2,6 +2,8 @@
 
 **The nurse types 98.6.**
 
+**[Try it](https://maryclovers.github.io/trial-entry/)**
+
 The box is in Celsius. If nothing says so, that patient is on record as boiled, and somebody finds it eight months later.
 
 So this is somewhere for a nurse to type in what happens at each visit of a trial. I took a real trial plan, an Alzheimer's patch study called H2Q-MC-LZZT that is public, and turned it into forms. 14 visits, 32 forms and 64 checks. The patients on the page are made up.
